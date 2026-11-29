@@ -1,5 +1,5 @@
 ---
-headline: "I started by matching payments by hand. Now I build the products that do it."
+headline: "I started by matching payments by hand, developed a passion for technology, and now I turn complex systems into products people trust."
 photo: ""   # TODO: portrait file in assets/, shown grayscale
 ---
 

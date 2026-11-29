@@ -5,3 +5,6 @@ interview-prep/
 
 # Personal task list, kept local
 TASKS.md
+
+# Exported images (LinkedIn banner etc.), not part of the site
+exports/
