@@ -1,1 +1,7 @@
 .DS_Store
+
+# Private interview prep, not for the public repo
+interview-prep/
+
+# Personal task list, kept local
+TASKS.md

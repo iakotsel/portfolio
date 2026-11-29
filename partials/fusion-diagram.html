@@ -1,0 +1,70 @@
+<figure class="md-figure md-figure--diagram">
+        <svg class="diagram" viewBox="0 0 1150 390" fill="currentColor" role="img" aria-label="Data flows from source systems through connector modules into a governed infrastructure layer spanning SaaS and on-prem, then out through access modules to third-party services and applications.">
+          <defs>
+            <marker id="wf-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+              <path d="M0,0 L10,5 L0,10 z" fill="currentColor"></path>
+            </marker>
+            <g id="db-cyl">
+              <path d="M0,7 A22,7 0 0,0 44,7 L44,23 A22,7 0 0,1 0,23 Z" fill="currentColor" fill-opacity="0.10" stroke="currentColor" stroke-width="1.3"></path>
+              <ellipse cx="22" cy="7" rx="22" ry="7" fill="currentColor" fill-opacity="0.20" stroke="currentColor" stroke-width="1.3"></ellipse>
+            </g>
+            <g id="mod-cube">
+              <polygon points="0,6 6,0 26,0 20,6" fill="currentColor" fill-opacity="0.32" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"></polygon>
+              <polygon points="20,6 26,0 26,20 20,26" fill="currentColor" fill-opacity="0.22" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"></polygon>
+              <rect x="0" y="6" width="20" height="20" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-width="1.2"></rect>
+            </g>
+          </defs>
+
+          <text x="62" y="28" text-anchor="middle" font-family="var(--font-heading)" font-weight="800" font-size="15">Systems &amp;</text>
+          <text x="62" y="48" text-anchor="middle" font-family="var(--font-heading)" font-weight="800" font-size="15">Data Sources</text>
+          <text x="243" y="28" text-anchor="middle" font-family="var(--font-heading)" font-weight="800" font-size="15">Connector</text>
+          <text x="243" y="48" text-anchor="middle" font-family="var(--font-heading)" font-weight="800" font-size="15">modules</text>
+          <text x="495" y="18" text-anchor="middle" font-family="var(--font-heading)" font-weight="800" font-size="15">Data Management,</text>
+          <text x="495" y="36" text-anchor="middle" font-family="var(--font-heading)" font-weight="800" font-size="15">Governance &amp;</text>
+          <text x="495" y="54" text-anchor="middle" font-family="var(--font-heading)" font-weight="800" font-size="15">Controls</text>
+          <text x="773" y="28" text-anchor="middle" font-family="var(--font-heading)" font-weight="800" font-size="15">Access</text>
+          <text x="773" y="48" text-anchor="middle" font-family="var(--font-heading)" font-weight="800" font-size="15">modules</text>
+          <text x="985" y="189" text-anchor="middle" font-family="var(--font-heading)" font-weight="800" font-size="15">3rd Party</text>
+          <text x="985" y="211" text-anchor="middle" font-family="var(--font-heading)" font-weight="800" font-size="15">Services &amp;</text>
+          <text x="985" y="233" text-anchor="middle" font-family="var(--font-heading)" font-weight="800" font-size="15">Applications</text>
+
+          <use href="#db-cyl" x="40" y="105"></use>
+          <use href="#db-cyl" x="40" y="160"></use>
+          <use href="#db-cyl" x="40" y="215"></use>
+          <use href="#db-cyl" x="40" y="270"></use>
+
+          <use href="#mod-cube" x="230" y="107"></use>
+          <use href="#mod-cube" x="230" y="162"></use>
+          <use href="#mod-cube" x="230" y="217"></use>
+          <use href="#mod-cube" x="230" y="272"></use>
+
+          <line x1="84" y1="120" x2="230" y2="120" stroke="currentColor" stroke-width="1.2" stroke-dasharray="4 4" marker-end="url(#wf-arrow)"></line>
+          <line x1="84" y1="175" x2="230" y2="175" stroke="currentColor" stroke-width="1.2" stroke-dasharray="4 4" marker-end="url(#wf-arrow)"></line>
+          <line x1="84" y1="230" x2="230" y2="230" stroke="currentColor" stroke-width="1.2" stroke-dasharray="4 4" marker-end="url(#wf-arrow)"></line>
+          <line x1="84" y1="285" x2="230" y2="285" stroke="currentColor" stroke-width="1.2" stroke-dasharray="4 4" marker-end="url(#wf-arrow)"></line>
+
+          <line x1="256" y1="120" x2="340" y2="210" stroke="currentColor" stroke-width="1" stroke-opacity="0.55"></line>
+          <line x1="256" y1="175" x2="340" y2="210" stroke="currentColor" stroke-width="1" stroke-opacity="0.55"></line>
+          <line x1="256" y1="230" x2="340" y2="210" stroke="currentColor" stroke-width="1" stroke-opacity="0.55"></line>
+          <line x1="256" y1="285" x2="340" y2="210" stroke="currentColor" stroke-width="1" stroke-opacity="0.55"></line>
+
+          <path d="M340,90 A155,18 0 0,0 650,90 L650,330 A155,18 0 0,1 340,330 Z" fill="currentColor" fill-opacity="0.06" stroke="currentColor" stroke-width="1.5"></path>
+          <ellipse cx="495" cy="330" rx="155" ry="18" fill="currentColor" fill-opacity="0.10" stroke="currentColor" stroke-width="1.5"></ellipse>
+          <ellipse cx="495" cy="90" rx="155" ry="18" fill="currentColor" fill-opacity="0.22" stroke="currentColor" stroke-width="1.5"></ellipse>
+          <text x="495" y="204" text-anchor="middle" font-family="var(--font-heading)" font-weight="800" font-size="17">Infrastructure Layer</text>
+          <text x="495" y="228" text-anchor="middle" font-size="14" fill-opacity="0.75">(SaaS &amp; On-Prem)</text>
+
+          <line x1="650" y1="210" x2="760" y2="150" stroke="currentColor" stroke-width="1" stroke-opacity="0.55"></line>
+          <line x1="650" y1="210" x2="760" y2="210" stroke="currentColor" stroke-width="1" stroke-opacity="0.55"></line>
+          <line x1="650" y1="210" x2="760" y2="270" stroke="currentColor" stroke-width="1" stroke-opacity="0.55"></line>
+
+          <use href="#mod-cube" x="760" y="137"></use>
+          <use href="#mod-cube" x="760" y="197"></use>
+          <use href="#mod-cube" x="760" y="257"></use>
+
+          <line x1="786" y1="150" x2="900" y2="199" stroke="currentColor" stroke-width="1.2" stroke-dasharray="4 4" marker-end="url(#wf-arrow)"></line>
+          <line x1="786" y1="210" x2="900" y2="211" stroke="currentColor" stroke-width="1.2" stroke-dasharray="4 4" marker-end="url(#wf-arrow)"></line>
+          <line x1="786" y1="270" x2="900" y2="223" stroke="currentColor" stroke-width="1.2" stroke-dasharray="4 4" marker-end="url(#wf-arrow)"></line>
+        </svg>
+        <figcaption class="figcaption">How Fusion moves data: source systems in on the left through connector modules, governed centrally across SaaS and on-prem infrastructure, out through access modules to third-party services and applications on the right.</figcaption>
+      </figure>
