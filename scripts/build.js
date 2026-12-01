@@ -25,6 +25,9 @@ const CASE_GROUPS = [
   { label: 'DTACT · 2024 – present', slugs: ['dtact-fusion-mvp', 'dtact-ai-alert-triage'] },
   { label: 'Tesla · 2018 – 2024', slugs: ['tesla-amortisation-tool', 'tesla-polish-receipts', 'tesla-tax-reconciliation'] },
 ];
+/* Public address of the site, used for link previews (LinkedIn, Slack). */
+const SITE_URL = 'https://iakotsel.github.io/portfolio/';
+
 const CASE_ORDER = CASE_GROUPS.flatMap((g) => g.slugs);
 
 /* ---------- markdown ---------- */
@@ -223,6 +226,13 @@ function page({ title, description, current, main }) {
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(description || '')}">
 <meta name="theme-color" content="#080a11">
+<meta property="og:type" content="website">
+<meta property="og:title" content="${esc(title)}">
+<meta property="og:description" content="${esc(description || '')}">
+<meta property="og:image" content="${SITE_URL}assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/logo/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/logo/app-icon.svg">
 <script>
