@@ -5,6 +5,14 @@ interview-prep/
 
 # Personal task list, kept local
 TASKS.md
+fusion-mvp.md
 
 # Exported images (LinkedIn banner etc.), not part of the site
 exports/
+
+# Content files the build does not read (scripts/build.js), kept local
+content/README.md
+content/about.md
+content/stories/
+content/case-studies/_template.md
+content/writing/_template.md

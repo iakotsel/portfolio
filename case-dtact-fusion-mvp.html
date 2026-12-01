@@ -6,6 +6,13 @@
 <title>Fusion MVP: a virtual data lake in eight weeks, Iakovos Tselentis</title>
 <meta name="description" content="An EU-made, virtual-first data lake: query data where it lives, without heavy pipelines or US lock-in.">
 <meta name="theme-color" content="#080a11">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Fusion MVP: a virtual data lake in eight weeks, Iakovos Tselentis">
+<meta property="og:description" content="An EU-made, virtual-first data lake: query data where it lives, without heavy pipelines or US lock-in.">
+<meta property="og:image" content="https://iakotsel.github.io/portfolio/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/logo/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/logo/app-icon.svg">
 <script>
@@ -63,16 +70,37 @@
   <a class="back-link" href="index.html#cases">← All case studies</a>
   <p class="eyebrow">Case study · DTACT · Data platform · 0→1</p>
   <h1 class="text-display-sm measure-24">Fusion MVP: a virtual data lake in eight weeks</h1>
-  <dl class="facts"><div><dt class="label-sm">My role</dt><dd>Product Manager</dd></div><div><dt class="label-sm">Timeline</dt><dd>8 weeks</dd></div><div><dt class="label-sm">Headline result</dt><dd>€1M pilot</dd></div></dl>
-  <div class="text-lede tldr"><p>Built and shipped the DTACT Fusion MVP in eight weeks: a virtual-first data lake on top of the existing Fusion engine. Parallel testing with a strategic customer converted into a €1M pilot contract and unlocked a €10M+ pipeline.</p></div>
+  <dl class="facts"><div><dt class="label-sm">My role</dt><dd>Product Manager</dd></div><div><dt class="label-sm">Timeline</dt><dd>8 weeks (~8 sprints)</dd></div><div><dt class="label-sm">Team</dt><dd>2 full-stack engineers, 1 infra engineer, 2 staff engineers (part-time)</dd></div><div><dt class="label-sm">Headline result</dt><dd>€1M pilot</dd></div></dl>
+  <div class="text-lede tldr"><p>Built and shipped the DTACT Fusion MVP in eight weeks: a virtual-first data lake on top of the existing Fusion engine. Parallel testing with a strategic customer converted into a €1M pilot contract and unlocked a €10M+ pipeline.</p>
+<p><strong>Connect once. Query where it lives. Control who gets it. Made in the EU.</strong></p></div>
 </header>
 
 <div class="container prd">
-  <nav class="toc" aria-label="On this page"><p class="eyebrow-sm">On this page</p><a href="#problem">Problem</a><a href="#approach">Approach</a><a href="#results">Results</a></nav>
+  <nav class="toc" aria-label="On this page"><p class="eyebrow-sm">On this page</p><a href="#problem">Problem</a><a href="#why-this-why-now">Why this, why now</a><a href="#target-audience">Target audience</a><a href="#stakeholders">Stakeholders</a><a href="#what-we-measure">What we measure</a><a href="#approach">Approach</a><a href="#delivery">Delivery</a><a href="#example-user-stories">Example user stories</a><a href="#results">Results</a><a href="#learnings-and-what-i-d-do-next">Learnings and what I'd do next</a></nav>
   <article class="prd__body">
     <section id="problem" class="prd-section">
       <h2 class="text-h2">Problem</h2>
-      <div class="md"><p>Data providers require heavy ETL pipelines and complex implementations, plus vendor lock-in, and most options are US-based, leaving the EU market with very few alternatives.</p></div>
+      <div class="md"><p>Incumbent data platforms need many consulting hours for implementation and change management, specialist hires or retraining, and they lock teams in, which makes migration hard. Most options are US-based, leaving the EU market with very few alternatives.</p>
+<p>Our launch partner ran two paid data platforms alongside many internal data solutions. Every new project carried overhead and cognitive load, data experts were hard to move between tools, and getting from raw data to a usable dashboard or application took <strong>months</strong>.</p>
+<p><strong>Problem statement:</strong> &quot;Data teams need a way to turn data from many systems into dashboards and applications without new specialists, extra pipelines or another lock-in, because today it takes months and ties experts to individual tools.&quot;</p></div>
+    </section>
+    <section id="why-this-why-now" class="prd-section">
+      <h2 class="text-h2">Why this, why now</h2>
+      <div class="md"><ul class="md-list"><li><strong>Data sovereignty:</strong> EU organisations want control over where their data lives and who can reach it.</li><li><strong>AI needs governed data:</strong> AI agents need access to company data, with control over who gets what.</li><li><strong>A proven need:</strong> we identified it six months before the MVP was assigned. By the time the build started, many of the screens and user stories were already designed and validated with existing DTACT customers in cybersecurity.</li><li><strong>Business case:</strong> eight weeks of a small team, reusing existing code and infrastructure, against a paid pilot with a strategic partner.</li></ul></div>
+    </section>
+    <section id="target-audience" class="prd-section">
+      <h2 class="text-h2">Target audience</h2>
+      <div class="md"><ul class="md-list"><li><strong>Launch customer:</strong> a strategic partner of DTACT, on a paid pilot.</li><li><strong>Primary users:</strong> tech-savvy data analysts and data engineers.</li><li><strong>Secondary user:</strong> the admin who invites the team and decides who gets which data.</li><li><strong>How I learned:</strong> before the build, I validated screens and user stories with existing DTACT customers in cybersecurity. During the pilot, I held weekly check-ins with the partner.</li><li><strong>What the pilot taught us:</strong> the MCP access layer could do more than share data. It could also build new connectors and custom apps, which we shipped as a beta after internal testing and UAT with the partner.</li></ul></div>
+    </section>
+    <section id="stakeholders" class="prd-section">
+      <h2 class="text-h2">Stakeholders</h2>
+      <div class="md"><div class="md-table"><table><thead><tr><th>Stakeholder</th><th>What they needed</th><th>How I involved them</th></tr></thead><tbody><tr><td>Leadership team</td><td>An MVP in two months for a strategic partner</td><td>Regular demos and alignment</td></tr><tr><td>Launch partner</td><td>A working platform on their own data</td><td>Weekly check-ins, UAT on new features</td></tr><tr><td>Staff engineers</td><td>A clear problem to de-risk</td><td>Spikes on the riskiest parts, architecture decisions</td></tr><tr><td>Engineering team</td><td>Clear epics and stable priorities</td><td>Epic planning, user stories, sprint planning</td></tr><tr><td>Design</td><td>A clear picture of each user problem</td><td>I explained the user problems behind every screen</td></tr></tbody></table></div>
+<p><strong>My role:</strong> I decided which parts of the existing architecture we would reuse, planned all the epics, and drove the designs by explaining user problems to designers and engineers.</p></div>
+    </section>
+    <section id="what-we-measure" class="prd-section">
+      <h2 class="text-h2">What we measure</h2>
+      <div class="md"><div class="md-table"><table><thead><tr><th>Metric</th><th>Type</th><th>Definition</th><th>Target</th></tr></thead><tbody><tr><td>Activation</td><td>Primary</td><td>A key user connects a first source and queries it</td><td>Within the first session</td></tr><tr><td>Platform stability</td><td>Guardrail</td><td>Uptime, failed queries, CPU and RAM usage</td><td>Green throughout the pilot</td></tr><tr><td>Partner satisfaction</td><td>Leading</td><td>Weekly check-ins: blockers, requests, sentiment</td><td>Blockers resolved fast</td></tr><tr><td>Pilot conversion</td><td>Outcome</td><td>The paid pilot becomes a contract</td><td>Contract signed</td></tr></tbody></table></div>
+<p>Activation proved the core promise: from a raw source to a query in one session, against months with existing tools. Stability was the condition for trust, because the partner would only run business-critical processes on a platform that stays up. Weekly check-ins surfaced blockers before they became reasons not to sign. Together they turned the paid pilot into a <strong>€1M contract</strong>.</p></div>
     </section>
     <section id="approach" class="prd-section">
       <h2 class="text-h2">Approach</h2>
@@ -148,11 +176,24 @@
         <figcaption class="figcaption">How Fusion moves data: source systems in on the left through connector modules, governed centrally across SaaS and on-prem infrastructure, out through access modules to third-party services and applications on the right.</figcaption>
       </figure>
 
-<ul class="md-list"><li><strong>Virtual first:</strong> query data where it lives instead of copying it, so customers skip heavy pipelines and storage.</li><li><strong>Permissions in the path:</strong> access rules are applied centrally, before anything leaves through the API.</li><li><strong>Speak existing tools:</strong> one API that Claude Code, Postgres and OData clients already understand.</li></ul></div>
+<ul class="md-list"><li><strong>Connect:</strong> every source is connected once, with secrets managed centrally. Data stays where it lives unless a copy is needed; streamed data is indexed so it can be queried right away.</li><li><strong>Manage:</strong> tag data, query it with PostgreSQL, build materialised views, and watch data health and audit logs.</li><li><strong>Access:</strong> decide who sees what by role or group, and share data through tools teams already use: MCP, Postgres, an HTTP API, and BI tools.</li></ul>
+<ul class="md-list"><li><strong>Key decision:</strong> reuse existing code, infrastructure and features wherever possible. That is what made eight weeks possible.</li><li><strong>Constraint:</strong> SaaS only for the MVP. Everything was built containerised, so self-hosted deployment could follow without a rebuild.</li><li><strong>Out of scope:</strong> self-hosted deployment, more than 10 connectors, and more than one access connector.</li></ul></div>
+    </section>
+    <section id="delivery" class="prd-section">
+      <h2 class="text-h2">Delivery</h2>
+      <div class="md"><ul class="md-list"><li><strong>Plan:</strong> about eight one-week sprints. Epics: new infrastructure reusing existing code; a connector marketplace; the MCP access connector; the manage and query screens; a spike on access controls; and platform observability and monitoring.</li><li><strong>MVP scope:</strong> 10 connectors (e.g. MySQL, S3, an ingest endpoint, file upload), a manage and query layer with basic access control, and one access connector.</li><li><strong>Biggest risk:</strong> fine-grained access control at schema level. It moved to a later release.</li><li><strong>Context:</strong> the team was growing while we built.</li></ul></div>
+    </section>
+    <section id="example-user-stories" class="prd-section">
+      <h2 class="text-h2">Example user stories</h2>
+      <div class="md"><ul class="md-list"><li>As an admin, I want to control which user gets access to which data, viewed per user and per data set, so that people only see what they should.<ul><li>Acceptance: Given a user without access to a schema, when they query it, then the query is refused and the attempt is logged.</li></ul></li><li>As a data engineer, I want a step-by-step workflow to connect a new source such as MySQL, including a connection test, so that I can connect it without help.<ul><li>Acceptance: Given valid details, when I test the connection, then I see success and can save the source. Given wrong credentials, I see which field failed.</li></ul></li><li>As the PM and an engineer of the product, I want to know at any moment whether the platform is live and healthy, so that we can act before an issue hits the business-critical processes our clients run on it.</li></ul></div>
     </section>
     <section id="results" class="prd-section">
       <h2 class="text-h2">Results</h2>
       <div class="md"><ul class="md-list"><li><strong>8 weeks</strong> from idea to shipped MVP</li><li><strong>€1M</strong> pilot contract from parallel testing with a strategic customer</li><li><strong>€10M+</strong> pipeline unlocked</li></ul></div>
+    </section>
+    <section id="learnings-and-what-i-d-do-next" class="prd-section">
+      <h2 class="text-h2">Learnings and what I'd do next</h2>
+      <div class="md"><ul class="md-list"><li><strong>One room, every week.</strong> Ambitious goals on tight timelines need constant alignment. Next time I'd run one weekly alignment and UAT session with the whole leadership team, instead of separate demos, so concerns surface once and in the open.</li><li><strong>Plan for a growing team.</strong> New team members slow a team down for a while. I'd agree a capacity-adjusted plan with leadership upfront.</li><li><strong>Measure satisfaction, not just hear it.</strong> I'd add a short scorecard to each check-in (confidence to roll out, top blocker, what got easier), track usage per user, and watch how long blockers stay open.</li></ul></div>
     </section>
     <p class="text-small">Full write-up in progress. More detail on request.</p>
     <a class="next-link" href="case-dtact-ai-alert-triage.html"><span class="label-sm">Next case study</span><span class="text-h3">An AI assistant for cybersecurity alert triage →</span></a>
